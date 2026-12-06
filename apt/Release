@@ -1,16 +1,16 @@
 Architectures: amd64
-Date: Sun, 06 Dec 2026 16:00:26 +0000
+Date: Sun, 06 Dec 2026 16:09:43 +0000
 Label: Logicrf Stream Recorder
 Origin: LogicRF
 MD5Sum:
- eb19602ebafef4636ea0ff545abe815f             1191 Packages
- 22a72e8a81ce42fa11daf12fc244e946              727 Packages.gz
+ 014233c3a8473b611746c6c60ff8baf8             2334 Packages
+ 38e119d1474a2ac6254883659b9e3b93              899 Packages.gz
 SHA1:
- 695c6468596d96680a4b74a4fa38d4e368726e67             1191 Packages
- edb3c559b8bb451b4ce08e9c58a5e691a3515b72              727 Packages.gz
+ a650d34d19972a5b9c6ffb304c19915856bfd881             2334 Packages
+ 893311740a70bc1924f2a9d2e9f0bd137c305175              899 Packages.gz
 SHA256:
- 5f32d3e96ded6fdc71ee710bf57cb02f2ac5cf3c73dd69fd67a3c37dc7e2a3f9             1191 Packages
- 652027d9195ffd40c2dfcb96545b0ddd7f77b2defcf1969296fb64057f1496bb              727 Packages.gz
+ 8cfaa053da863e4f1e68c76570a2cac73d086a37db4d27f37db2232be5dc05fa             2334 Packages
+ a2b766791d48ae9a168cc9fa1e0b6fcf22e11a40278cf189526232b480904a72              899 Packages.gz
 SHA512:
- 71b4db54565ac36edecdb1962d151b7c6cf8cef63d133aba0b57db4cbd57100f15e00fd543ccdbe77bc1209abdac537f520b9184bedc718bb66dc67505d6320f             1191 Packages
- 004c567fbbbfd65186613d96c3baab5c39256c5f6a4e17d4c77801e66c3f9b29ce351281ac7634ed621e3c8710dbc839552b7e8639df691f6433c05150e5d9c0              727 Packages.gz
+ f26acbbf7085850d524978b7e5256bc2e296d2dd2fe566c13cc5eaf2c55a55197e47b5ec5426165d100e35ae19d35f5acb7a936cfed131d5facd97dba713d751             2334 Packages
+ 5d547b5423065d916a92fd54990c4f0f4a0c636e3db8ed445869d5d8a28de2a9f2a1742663a4f8abcefc02acab893ce5e0ad184371e3f49898afbc0c2305477d              899 Packages.gz
