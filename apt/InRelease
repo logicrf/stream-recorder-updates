@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Date: Sun, 06 Dec 2026 16:00:26 +0000
+Label: Logicrf Stream Recorder
+Origin: LogicRF
+MD5Sum:
+ eb19602ebafef4636ea0ff545abe815f             1191 Packages
+ 22a72e8a81ce42fa11daf12fc244e946              727 Packages.gz
+SHA1:
+ 695c6468596d96680a4b74a4fa38d4e368726e67             1191 Packages
+ edb3c559b8bb451b4ce08e9c58a5e691a3515b72              727 Packages.gz
+SHA256:
+ 5f32d3e96ded6fdc71ee710bf57cb02f2ac5cf3c73dd69fd67a3c37dc7e2a3f9             1191 Packages
+ 652027d9195ffd40c2dfcb96545b0ddd7f77b2defcf1969296fb64057f1496bb              727 Packages.gz
+SHA512:
+ 71b4db54565ac36edecdb1962d151b7c6cf8cef63d133aba0b57db4cbd57100f15e00fd543ccdbe77bc1209abdac537f520b9184bedc718bb66dc67505d6320f             1191 Packages
+ 004c567fbbbfd65186613d96c3baab5c39256c5f6a4e17d4c77801e66c3f9b29ce351281ac7634ed621e3c8710dbc839552b7e8639df691f6433c05150e5d9c0              727 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQQwnSzEowiXixgaGrDtQFAKJfx3IgUCaxWGmgAKCRDtQFAKJfx3
+Io9xAQDRoX9GtnELRu2ZxHD2rcje6ujBHpGbdDInuA82c3zgkgEArIeoVjCPz17b
+Fpl7HmwCUPZL49MYuX0fMLtMZYL3PQE=
+=HLfb
+-----END PGP SIGNATURE-----

@@ -1,0 +1,16 @@
+Package: logicrf-stream-recorder
+Version: 0.1.2~review04e+ad090c3b-7
+Architecture: amd64
+Maintainer: LogicRF Technologies <info@logicrf.com>
+Depends: libc6 (>= 2.34),libstdc++6,libgcc-s1,libfontconfig1,libfreetype6,libglib2.0-0,libdbus-1-3,libgl1,libgl1-mesa-dri,libx11-6,libx11-xcb1,libxext6,libxcb1,libpng16-16,libpcre3,zlib1g,libxcb-icccm4,libxcb-image0,libxcb-keysyms1,libxcb-randr0,libxcb-render-util0,libxcb-render0,libxcb-shape0,libxcb-shm0,libxcb-sync1,libxcb-util1,libxcb-xfixes0,libxcb-xinerama0,libxcb-xkb1,libxkbcommon0,libxkbcommon-x11-0,fonts-dejavu-core,apt,policykit-1,util-linux
+Filename: pool/logicrf-stream-recorder_0.1.2~review04e+ad090c3b-7_amd64.deb
+Size: 23625612
+MD5sum: 384217f90b01d82b2ff6d8d68c20d29d
+SHA1: 1f117b915a7046a056b3d8cc726ecec1c6b60e30
+SHA256: 8da945e723f6abbd031cbf5d260e91b9e5fc3773f7e8af7301cf3c3027d9b65b
+Section: science
+Priority: optional
+Description: Logicrf Stream Recorder for R508 and S508
+ Qt workstation for STREAM acquisition, recording and analysis.
+X-Logicrf-Release-Note: Stream Recorder 04E-7: active capture 200ms polling, strict direct-start ADC readback, unified tagged filename preview, and DAQ storage-root local BIN resolution.
+
