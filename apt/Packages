@@ -1,4 +1,20 @@
 Package: logicrf-stream-recorder
+Version: 0.1.2~review04e+ad090c3b-17
+Architecture: amd64
+Maintainer: LogicRF Technologies <info@logicrf.com>
+Depends: libc6 (>= 2.34),libstdc++6,libgcc-s1,libfontconfig1,libfreetype6,libglib2.0-0,libdbus-1-3,libgl1,libgl1-mesa-dri,libx11-6,libx11-xcb1,libxext6,libxcb1,libpng16-16,libpcre3,zlib1g,libxcb-icccm4,libxcb-image0,libxcb-keysyms1,libxcb-randr0,libxcb-render-util0,libxcb-render0,libxcb-shape0,libxcb-shm0,libxcb-sync1,libxcb-util1,libxcb-xfixes0,libxcb-xinerama0,libxcb-xkb1,libxkbcommon0,libxkbcommon-x11-0,fonts-dejavu-core,apt,policykit-1,util-linux
+Filename: pool/logicrf-stream-recorder_0.1.2~review04e+ad090c3b-17_amd64.deb
+Size: 23658710
+MD5sum: b8874098ad58ab78aa63c8d50f28f743
+SHA1: f694c3ebc9d91f1209d9bd43ed3eb5f18cfb9314
+SHA256: a4a32b7a086a86a85f64ce53049b8c2017a5fc4d5a72f2f584b089067ee5dc90
+Section: science
+Priority: optional
+Description: Logicrf Stream Recorder for R508 and S508
+ Qt workstation for STREAM acquisition, recording and analysis.
+X-Logicrf-Release-Note: Keep workstation controls accessible with either language and explain when recording settings take effect.
+
+Package: logicrf-stream-recorder
 Version: 0.1.2~review04e+ad090c3b-4
 Architecture: amd64
 Maintainer: LogicRF Technologies <info@logicrf.com>
